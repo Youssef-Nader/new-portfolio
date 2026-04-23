@@ -1,0 +1,33 @@
+/* Home skills section styles are extracted for reuse and clarity. */
+
+.section {
+  @apply border-y border-white/10 bg-black/20 py-20 md:py-28;
+}
+
+.container {
+  @apply grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr];
+}
+
+.intro {
+  @apply space-y-8;
+}
+
+.note {
+  @apply max-w-lg text-sm uppercase tracking-[0.28em] text-foreground/45;
+}
+
+.cardsGrid {
+  @apply grid gap-4 sm:grid-cols-2 xl:grid-cols-3;
+}
+
+.card {
+  @apply h-full rounded-[1.75rem] border border-white/10 bg-surface/80 p-6 shadow-glass transition hover:border-accent/40;
+}
+
+.title {
+  @apply font-heading text-xl font-bold tracking-tight;
+}
+
+.description {
+  @apply mt-3 leading-7 text-foreground/65;
+}

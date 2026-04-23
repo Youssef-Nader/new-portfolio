@@ -1,0 +1,5 @@
+/* Contact page now only controls vertical rhythm between sections. */
+
+.page {
+  @apply space-y-16 py-10 md:space-y-24;
+}

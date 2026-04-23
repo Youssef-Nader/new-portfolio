@@ -1,0 +1,49 @@
+/* Contact form styles are colocated with the form logic. */
+
+.form {
+  @apply space-y-8;
+}
+
+.fieldGrid {
+  @apply grid gap-6 md:grid-cols-2;
+}
+
+.fieldLabel {
+  @apply space-y-3;
+}
+
+.fieldBlock {
+  @apply block space-y-3;
+}
+
+.labelText {
+  @apply text-xs uppercase tracking-[0.24em] text-foreground/60;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-black/45 bg-white/5 px-5 py-4 text-sm outline-none transition placeholder:text-foreground/35 focus:border-black focus:bg-white/10 dark:border-white/10 dark:focus:border-accent/50;
+}
+
+.textarea {
+  @apply w-full rounded-[1.5rem] border border-black/45 bg-white/5 px-5 py-4 text-sm outline-none transition placeholder:text-foreground/35 focus:border-black focus:bg-white/10 dark:border-white/10 dark:focus:border-accent/50;
+}
+
+.footer {
+  @apply flex flex-col items-center justify-center gap-4 pt-2;
+}
+
+.submitButton {
+  @apply min-w-[12rem] px-8 shadow-glow;
+}
+
+.helperText {
+  @apply text-center text-sm text-foreground/60;
+}
+
+.helperTextSuccess {
+  @apply font-medium text-emerald-400;
+}
+
+.helperTextError {
+  @apply text-red-400;
+}

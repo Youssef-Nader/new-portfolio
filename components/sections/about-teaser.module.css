@@ -1,0 +1,29 @@
+/* About teaser styles are separated from the section markup. */
+
+.section {
+  @apply py-20 md:py-28;
+}
+
+.card {
+  @apply relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface/85 p-8 shadow-glass md:p-14;
+}
+
+.background {
+  @apply absolute inset-0 bg-accent-radial opacity-60;
+}
+
+.content {
+  @apply relative z-10 max-w-3xl space-y-6;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.28em] text-tertiary;
+}
+
+.title {
+  @apply font-heading text-4xl font-extrabold tracking-tight md:text-5xl;
+}
+
+.text {
+  @apply text-lg leading-8 text-foreground/70;
+}

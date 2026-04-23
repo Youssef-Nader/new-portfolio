@@ -1,0 +1,33 @@
+/* About story styles keep descriptive content structured and reusable. */
+
+.layout {
+  @apply grid gap-10 lg:grid-cols-[1.1fr_0.9fr];
+}
+
+.storyCard {
+  @apply rounded-[2rem] border border-white/10 bg-surface/80 p-8 shadow-glass md:p-10;
+}
+
+.storyTitle {
+  @apply font-heading text-3xl font-bold tracking-tight;
+}
+
+.storyBody {
+  @apply mt-6 space-y-5 leading-8 text-foreground/70;
+}
+
+.sideStack {
+  @apply grid gap-6;
+}
+
+.sideCard {
+  @apply rounded-[2rem] border border-white/10 bg-surface/80 p-8 shadow-glass;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.24em] text-tertiary;
+}
+
+.sideText {
+  @apply mt-4 text-lg leading-8 text-foreground/70;
+}

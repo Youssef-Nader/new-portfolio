@@ -1,0 +1,77 @@
+/* Contact content styles organize the form and the supporting sidebar. */
+
+.layout {
+  @apply grid gap-8 lg:grid-cols-[1.1fr_0.9fr];
+}
+
+.formShell {
+  @apply rounded-[2rem] border border-white/10 bg-surface/80 p-8 shadow-glass md:p-10;
+}
+
+.sidebar {
+  @apply space-y-6;
+}
+
+.infoCard {
+  @apply rounded-[2rem] border border-white/10 bg-surface/80 p-8 shadow-glass;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.24em] text-tertiary;
+}
+
+.infoList {
+  @apply mt-6 space-y-5;
+}
+
+.label {
+  @apply text-sm text-foreground/55;
+}
+
+.valueLink {
+  @apply mt-2 block text-lg font-semibold transition hover:text-accent;
+}
+
+.valueText {
+  @apply mt-2 text-lg font-semibold;
+}
+
+.networkList {
+  @apply mt-6 space-y-4;
+}
+
+.networkLink {
+  @apply flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-5 py-4 transition hover:border-accent/40 hover:bg-white/10;
+}
+
+.networkTitle {
+  @apply font-heading text-lg font-bold;
+}
+
+.networkValue {
+  @apply text-sm text-foreground/60;
+}
+
+.networkArrow {
+  @apply text-foreground/45;
+}
+
+.highlightCard {
+  @apply overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-accent/25 via-violet-500/15 to-fuchsia-500/10 p-8 shadow-glass;
+}
+
+.highlightTitle {
+  @apply text-xs uppercase tracking-[0.24em] text-black/70;
+}
+
+.highlightText {
+  @apply mt-4 font-heading text-3xl font-bold text-black;
+}
+
+:global(.dark) .highlightTitle {
+  @apply text-white/70;
+}
+
+:global(.dark) .highlightText {
+  @apply text-white;
+}

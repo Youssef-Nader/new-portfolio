@@ -1,0 +1,126 @@
+/* Project card styles are extracted for easier reuse and editing. */
+
+.card {
+  @apply relative overflow-hidden rounded-[2rem] border border-white/10 bg-surface/80 shadow-glass transition duration-300 hover:-translate-y-1 hover:border-accent/40;
+}
+
+.media {
+  @apply relative overflow-hidden;
+}
+
+.mediaCompact {
+  @apply aspect-[4/3];
+}
+
+.mediaRegular {
+  @apply aspect-[16/10];
+}
+
+.mediaOverlay {
+  @apply absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.14),transparent_30%)];
+}
+
+.mediaMeta {
+  @apply absolute inset-x-6 top-6 flex items-center justify-end text-xs uppercase tracking-[0.24em] text-white/80;
+}
+
+.mediaArtwork {
+  @apply absolute inset-x-6 top-16 bottom-28 pointer-events-none;
+}
+
+.artFrame {
+  @apply absolute inset-0 rounded-[1.75rem] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.18),rgba(255,255,255,0.03))] p-4 backdrop-blur-[2px];
+}
+
+.artTopRow {
+  @apply flex items-center gap-2;
+}
+
+.artPill {
+  @apply h-2.5 w-20 rounded-full bg-white/50;
+}
+
+.artPillShort {
+  @apply h-2.5 w-10 rounded-full bg-white/25;
+}
+
+.artGrid {
+  @apply mt-4 grid h-[calc(100%-1.25rem)] grid-cols-[1.25fr_0.85fr] gap-3;
+}
+
+.artCardLarge {
+  @apply rounded-[1.35rem] border border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.22),rgba(255,255,255,0.05))] shadow-[inset_0_1px_0_rgba(255,255,255,0.15)];
+}
+
+.artColumn {
+  @apply flex flex-col gap-3;
+}
+
+.artCardSmall {
+  @apply min-h-[4.5rem] rounded-[1.2rem] border border-white/10 bg-[rgba(255,255,255,0.18)];
+}
+
+.artCardSmallMuted {
+  @apply flex-1 rounded-[1.2rem] border border-white/10 bg-black/10;
+}
+
+.artGlow {
+  @apply absolute -right-4 top-8 h-28 w-28 rounded-full bg-white/15 blur-3xl;
+}
+
+.mediaPanel {
+  @apply absolute inset-x-6 bottom-6 flex min-h-[8.5rem] flex-col justify-end rounded-3xl border border-white/15 bg-black/20 p-5 backdrop-blur-xl;
+}
+
+.mediaCaption {
+  @apply text-sm text-black/70;
+}
+
+.mediaTitle {
+  @apply mt-2 font-heading text-2xl font-bold leading-tight text-black;
+}
+
+.content {
+  @apply space-y-6 p-6 md:p-8;
+}
+
+.stack {
+  @apply flex flex-wrap gap-2;
+}
+
+.stackItem {
+  @apply rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] uppercase tracking-[0.2em] text-foreground/65;
+}
+
+.body {
+  @apply space-y-3;
+}
+
+.title {
+  @apply font-heading text-2xl font-bold tracking-tight text-black;
+}
+
+:global(.dark) .mediaCaption {
+  @apply text-white/70;
+}
+
+:global(.dark) .mediaTitle,
+:global(.dark) .title {
+  @apply text-white;
+}
+
+.summary {
+  @apply leading-8 text-foreground/70;
+}
+
+.actions {
+  @apply flex flex-wrap items-center gap-3;
+}
+
+.primaryLink {
+  @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-accent to-accent-strong px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5;
+}
+
+.secondaryLink {
+  @apply inline-flex items-center gap-2 rounded-full border border-outline/60 bg-white/5 px-5 py-3 text-sm font-semibold text-foreground transition hover:border-accent/50 hover:bg-white/10;
+}

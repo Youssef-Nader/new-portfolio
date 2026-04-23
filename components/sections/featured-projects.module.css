@@ -1,0 +1,17 @@
+/* Featured projects styles keep the section component concise. */
+
+.section {
+  @apply py-20 md:py-28;
+}
+
+.container {
+  @apply space-y-12;
+}
+
+.projectsGrid {
+  @apply grid gap-8 lg:grid-cols-[1.2fr_0.8fr];
+}
+
+.cta {
+  @apply flex justify-start;
+}

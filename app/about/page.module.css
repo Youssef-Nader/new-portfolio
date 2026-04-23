@@ -1,0 +1,5 @@
+/* About page now only controls page-level spacing between sections. */
+
+.page {
+  @apply space-y-20 py-10 md:space-y-28;
+}

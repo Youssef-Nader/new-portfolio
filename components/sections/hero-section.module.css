@@ -1,0 +1,157 @@
+/* Home hero styles are extracted so the section component stays readable. */
+
+.section {
+  @apply relative overflow-hidden py-16 md:py-28;
+}
+
+.background {
+  @apply pointer-events-none absolute inset-0 bg-accent-radial;
+}
+
+.layout {
+  @apply relative grid items-center gap-12 lg:grid-cols-[1.2fr_0.8fr];
+}
+
+.content {
+  @apply space-y-8;
+}
+
+.availability {
+  @apply inline-flex max-w-full flex-wrap items-center gap-3 rounded-3xl border border-white/10 bg-white/5 px-4 py-3 text-xs uppercase tracking-[0.18em] text-tertiary sm:rounded-full sm:py-2;
+}
+
+.dot {
+  @apply h-2 w-2 rounded-full bg-tertiary shadow-[0_0_16px_rgba(244,114,182,0.8)];
+}
+
+.availability[data-status="hiring"] .dot {
+  @apply bg-[rgb(8_168_14)] shadow-[0_0_16px_rgb(8_168_14_/_0.75)] dark:bg-[rgb(0_255_10)] dark:shadow-[0_0_16px_rgb(0_255_10_/_0.75)];
+}
+
+.availability[data-status="hiring"] {
+  @apply border-[rgb(8_168_14_/_0.75)] dark:border-[rgb(0_255_10_/_0.75)];
+}
+
+.availability[data-status="working"] .dot {
+  @apply bg-[rgb(255_2_2)] shadow-[0_0_16px_rgb(255_2_2_/_0.75)];
+}
+
+.availability[data-status="working"] {
+  @apply border-[rgb(255_2_2_/_0.75)];
+}
+
+.availabilityText {
+  @apply min-w-0 flex-1 leading-5;
+}
+
+.availabilityToggle {
+  @apply inline-flex shrink-0 items-center gap-2 rounded-full border border-outline/60 bg-surface/80 px-3 py-2 text-[11px] font-bold text-foreground transition hover:border-accent/50 hover:bg-surface;
+}
+
+@media (max-width: 640px) {
+  .availability {
+    @apply w-full items-center gap-3 text-[11px] tracking-[0.12em];
+  }
+
+  .availabilityText {
+    @apply flex-1;
+  }
+
+  .availabilityToggle {
+    @apply w-full basis-full justify-center px-4 py-3 text-xs tracking-[0.12em];
+  }
+}
+
+.availability[data-status="hiring"] .availabilityText,
+.availability[data-status="hiring"] .availabilityToggle {
+  @apply text-[rgb(8_168_14)] dark:text-[rgb(0_255_10)];
+}
+
+.availability[data-status="hiring"] .availabilityToggle {
+  @apply border-[rgb(8_168_14_/_0.4)] hover:border-[rgb(8_168_14_/_0.75)] dark:border-[rgb(0_255_10_/_0.4)] dark:hover:border-[rgb(0_255_10_/_0.75)];
+}
+
+.availability[data-status="working"] .availabilityText,
+.availability[data-status="working"] .availabilityToggle {
+  @apply text-[rgb(255_2_2)];
+}
+
+.availability[data-status="working"] .availabilityToggle {
+  @apply border-[rgb(255_2_2_/_0.4)] hover:border-[rgb(255_2_2_/_0.75)];
+}
+
+.headlineGroup {
+  @apply space-y-5;
+}
+
+.headline {
+  @apply font-heading text-5xl font-extrabold tracking-tight md:text-7xl xl:text-[5.5rem];
+}
+
+.accentTitle {
+  @apply mt-4 block bg-gradient-to-r from-accent to-violet-300 bg-clip-text text-transparent;
+}
+
+.intro {
+  @apply max-w-2xl text-lg leading-8 text-foreground/70 md:text-xl;
+}
+
+.actions {
+  @apply flex flex-wrap gap-4;
+}
+
+.panel {
+  @apply relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface/80 p-8 shadow-glow;
+}
+
+.panelGrid {
+  @apply absolute inset-0 bg-hero-grid bg-[size:42px_42px] opacity-15;
+}
+
+.panelContent {
+  @apply relative space-y-6;
+}
+
+.stats {
+  @apply grid grid-cols-2 gap-4;
+}
+
+.statCard {
+  @apply rounded-[1.75rem] border border-white/10 bg-white/5 p-5;
+}
+
+.statLabel {
+  @apply text-xs uppercase tracking-[0.24em] text-foreground/55;
+}
+
+.statValue {
+  @apply mt-3 font-heading text-2xl font-bold;
+}
+
+.signatureCard {
+  @apply rounded-[2rem] border border-white/10 bg-gradient-to-br from-accent/25 to-fuchsia-500/10 p-6;
+}
+
+.signatureLabel {
+  @apply text-sm uppercase tracking-[0.24em] text-black/65;
+}
+
+.signatureText {
+  @apply mt-4 font-heading text-3xl font-bold leading-tight text-black;
+}
+
+:global(.dark) .signatureLabel {
+  @apply text-white/65;
+}
+
+:global(.dark) .signatureText {
+  @apply text-white;
+}
+
+.pillGrid {
+  @apply grid gap-4 md:grid-cols-3;
+}
+
+.pill {
+  @apply rounded-[1.5rem] border border-white/10 bg-white/5 px-4 py-5 text-center text-sm font-semibold text-foreground/75;
+}

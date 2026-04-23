@@ -1,0 +1,41 @@
+/* About hero styles are separated from the route composition. */
+
+.layout {
+  @apply grid items-end gap-12 lg:grid-cols-[1.2fr_0.8fr];
+}
+
+.content {
+  @apply space-y-6;
+}
+
+.card {
+  @apply rounded-[2rem] border border-white/10 bg-surface/80 p-8 shadow-glass md:p-10;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.24em] text-tertiary;
+}
+
+.title {
+  @apply mt-4 font-heading text-2xl font-bold;
+}
+
+.text {
+  @apply mt-2 text-foreground/70;
+}
+
+.badgeRow {
+  @apply mt-6 flex flex-wrap gap-3 text-sm;
+}
+
+.accentBadge {
+  @apply rounded-full bg-accent/15 px-4 py-2 text-accent;
+}
+
+.mutedBadge {
+  @apply rounded-full border border-white/10 bg-white/5 px-4 py-2 text-foreground/75;
+}
+
+.buttonWrap {
+  @apply mt-8;
+}

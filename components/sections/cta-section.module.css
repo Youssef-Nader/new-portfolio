@@ -1,0 +1,33 @@
+/* CTA section styles are extracted to keep TSX focused on structure. */
+
+.section {
+  @apply py-20 md:py-28;
+}
+
+.card {
+  @apply relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-surface via-surface to-black p-10 text-center shadow-glow md:p-16;
+}
+
+.background {
+  @apply absolute inset-0 bg-accent-radial;
+}
+
+.content {
+  @apply relative z-10 mx-auto max-w-3xl space-y-6;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.28em] text-tertiary;
+}
+
+.title {
+  @apply font-heading text-4xl font-extrabold tracking-tight md:text-6xl;
+}
+
+.text {
+  @apply text-lg leading-8 text-foreground/70;
+}
+
+.action {
+  @apply flex justify-center;
+}

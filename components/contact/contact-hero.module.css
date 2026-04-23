@@ -1,0 +1,5 @@
+/* Contact hero styles keep the page intro compact and reusable. */
+
+.container {
+  @apply max-w-3xl space-y-6;
+}
